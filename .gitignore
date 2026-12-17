@@ -1,0 +1,14 @@
+# Simulation outputs / local executables
+*.vvp
+*.out
+*_sim
+*_compile
+*_check
+*.log.tmp
+
+# Tool work directories
+.openroad/
+build/
+tmp/
+*.swp
+*~

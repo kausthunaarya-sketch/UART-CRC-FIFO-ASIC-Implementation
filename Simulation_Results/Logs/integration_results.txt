@@ -1,0 +1,80 @@
+VCD info: dumpfile uart_crc_fifo.vcd opened for output.
+======================================
+ UART + FIFO + CRC INTEGRATION TEST
+======================================
+TX DEBUG: time=400000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=560000 state=0 send=1 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+Sent data byte: 0x31
+Expected CRC-8/ATM: 0x97
+TX DEBUG: time=720000 state=1 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=880000 state=5 send=0 ld_tx_data=1 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=1040000 state=5 send=0 ld_tx_data=0 tx_enable=0 tx_empty=0 tx_cnt=0 tx_out=1
+TX DEBUG: time=1200000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=0 tx_out=1
+TX DEBUG: time=1360000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=1 tx_out=0
+TX DEBUG: time=1520000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=2 tx_out=1
+TX DEBUG: time=1680000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=3 tx_out=0
+TX DEBUG: time=1840000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=4 tx_out=0
+TX DEBUG: time=2000000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=5 tx_out=0
+TX DEBUG: time=2160000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=6 tx_out=1
+TX DEBUG: time=2320000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=7 tx_out=1
+TX DEBUG: time=2480000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=8 tx_out=0
+TX DEBUG: time=2640000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=9 tx_out=0
+TX DEBUG: time=2800000 state=2 send=0 ld_tx_data=0 tx_enable=1 tx_empty=1 tx_cnt=0 tx_out=1
+Received FIFO data: 0x31
+PASS: Original data received
+TX DEBUG: time=2960000 state=3 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=3120000 state=6 send=0 ld_tx_data=1 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=3280000 state=6 send=0 ld_tx_data=0 tx_enable=0 tx_empty=0 tx_cnt=0 tx_out=1
+TX DEBUG: time=3440000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=0 tx_out=1
+TX DEBUG: time=3600000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=1 tx_out=0
+TX DEBUG: time=3760000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=2 tx_out=1
+TX DEBUG: time=3920000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=3 tx_out=1
+TX DEBUG: time=4080000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=4 tx_out=1
+TX DEBUG: time=4240000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=5 tx_out=0
+TX DEBUG: time=4400000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=6 tx_out=1
+TX DEBUG: time=4560000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=7 tx_out=0
+TX DEBUG: time=4720000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=8 tx_out=0
+TX DEBUG: time=4880000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=0 tx_cnt=9 tx_out=1
+TX DEBUG: time=5040000 state=4 send=0 ld_tx_data=0 tx_enable=1 tx_empty=1 tx_cnt=0 tx_out=1
+UART transmission completed.
+TX DEBUG: time=5200000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=5360000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=5520000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=5680000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=5840000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6000000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6160000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6320000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6480000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6640000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6800000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=6960000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=7120000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=7280000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=7440000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=7600000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=7760000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=7920000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=8080000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=8240000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=8400000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=8560000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=8720000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=8880000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=9040000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=9200000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=9360000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=9520000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=9680000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=9840000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+TX DEBUG: time=10000000 state=0 send=0 ld_tx_data=0 tx_enable=0 tx_empty=1 tx_cnt=0 tx_out=1
+--------------------------------------
+Original data expected: 0x31
+CRC expected:           0x97
+Received data observed: 1
+CRC error output:       0
+PASS: No CRC error reported
+--------------------------------------
+INTEGRATION TEST PASSED
+======================================
+uart_crc_fifo_tb.v:150: $finish called at 10040000 (1ps)

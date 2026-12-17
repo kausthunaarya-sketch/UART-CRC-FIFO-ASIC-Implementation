@@ -1,0 +1,81 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/uart_crc_fifo_top/base/6_1_fill.odb
+read_sdc ./results/sky130hd/uart_crc_fifo_top/base/6_1_fill.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+write_db ./results/sky130hd/uart_crc_fifo_top/base/6_final.odb
+write_sdc -no_timestamp ./results/sky130hd/uart_crc_fifo_top/base/6_final.sdc
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+Global output passed lec test
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /OpenROAD-flow-scripts/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation uart_crc_fifo_top (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 3699 rc segments
+[INFO RCX-0439] Coupling Cap extraction uart_crc_fifo_top ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 58% of 7416 wires extracted
+[INFO RCX-0442] 100% of 7416 wires extracted
+[INFO RCX-0045] Extract 863 nets, 4546 rsegs, 4546 caps, 6054 ccs
+[INFO RCX-0443] 863 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 1.38e-04 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 8.24e-07 V
+Worstcase IR drop: 1.04e-05 V
+Percentage drop  : 0.00 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 1.38e-04 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 9.36e-06 V
+Average voltage  : 7.21e-07 V
+Average IR drop  : 7.21e-07 V
+Worstcase IR drop: 9.36e-06 V
+Percentage drop  : 0.00 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                              3430   23845.37
+  Tap cell                                468     585.56
+  Clock buffer                             41     799.52
+  Timing Repair Buffer                     29     277.77
+  Inverter                                 27     101.35
+  Clock inverter                            9     135.13
+  Sequential cell                         251    6825.30
+  Multi-Input combinational cell          481    4127.71
+  Total                                  4736   36697.70
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 12852 um^2 35% utilization.
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_all.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_routing.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_placement.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_ir_drop.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_clocks.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/cts_default_txclk.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/cts_default_txclk_layout.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/cts_default_rxclk.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/cts_default_rxclk_layout.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_resizer.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_congestion.webp.png
+[WARNING GUI-0010] File path does not end with a valid extension, new path is: ./reports/sky130hd/uart_crc_fifo_top/base/final_worst_path.webp.png
+Elapsed time: 0:06.93[h:]min:sec. CPU time: user 5.70 sys 1.02 (96%). Peak memory: 171308KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+6_report                                  6            167                  N/A

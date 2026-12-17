@@ -1,0 +1,56 @@
+$date
+	Tue Oct 27 06:04:41 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module crc8_tb $end
+$var wire 8 ! crc_out [7:0] $end
+$var reg 8 " data_in [7:0] $end
+$var integer 32 # errors [31:0] $end
+$scope module uut $end
+$var wire 8 $ data_in [7:0] $end
+$var reg 8 % crc [7:0] $end
+$var reg 8 & crc_out [7:0] $end
+$var integer 32 ' i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b11111111111111111111111111111111 '
+b0 &
+b0 %
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#10000
+b111 !
+b111 &
+b111 %
+b11111111111111111111111111111111 '
+b1 "
+b1 $
+#20000
+b10010111 !
+b10010111 &
+b11111111111111111111111111111111 '
+b10010111 %
+b110001 "
+b110001 $
+#30000
+b11110011 !
+b11110011 &
+b11111111111111111111111111111111 '
+b11110011 %
+b11111111 "
+b11111111 $
+#50000
